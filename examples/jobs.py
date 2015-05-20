@@ -21,6 +21,7 @@ def job1(a, b):
 
 app = Flask(__name__)
 app.config.from_object(Config())
+app.debug = True
 
 scheduler = APScheduler()
 scheduler.init_app(app)
